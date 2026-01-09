@@ -1,0 +1,16 @@
+# Database files
+*.ibd
+*.frm
+*.opt
+
+# Logs & cache
+*.log
+cache/
+tmp/
+
+# Environment
+.env
+
+# OS
+Thumbs.db
+.DS_Store
